@@ -1,7 +1,7 @@
 PROTOCOL
 1. Telif Hakkı Bildirimi
 
-Copyright (c) 1994–2026 Muratcan Demirez.
+1994–2026 Muratcan Demirez.
 
 Bu belge, Muratcan Demirez'in hukuken hak sahibi olduğu yazılım kaynak kodları, dokümantasyon ve diğer özgün fikrî ürünler için hazırlanmıştır.
 
